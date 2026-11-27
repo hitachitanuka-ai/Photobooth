@@ -1,0 +1,6 @@
+{
+  "name": "Photobooth Studio",
+  "description": "A playful, free-to-use online photobooth and creative editor with sequential camera capture, 2–8 slot templates, stickers, filters, and free PNG, JPG, and GIF boomerang exports.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
